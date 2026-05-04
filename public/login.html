@@ -1,0 +1,39 @@
+<!-- public/login.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Travel Budget Tracker</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>✈️ Travel Budget Tracker</h1>
+    <h2>Login</h2>
+    
+    <div id="errorMessage" class="alert alert-danger" style="display: none;"></div>
+    
+    <form id="loginForm">
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" required>
+      </div>
+      
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" required>
+      </div>
+      
+      <button type="submit">Login</button>
+    </form>
+    
+    <p style="margin-top: 20px; text-align: center;">
+      Don't have an account? <a href="/register.html">Register here</a>
+    </p>
+  </div>
+  
+  <script src="/js/common.js"></script>
+  <script src="/js/auth.js"></script>
+</body>
+</html>
